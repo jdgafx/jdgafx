@@ -15,6 +15,7 @@ I architect and ship production AI systems across models, agents, data, interfac
 | Cloud TPU v5e Spot ML platform | Burst-and-delete ML workloads; `gemini-embedding-2` GA, `gemini-decision-1`, and Cloudflare R2 | [jdgafx/ndai-cloud-ml-platform](https://github.com/jdgafx/ndai-cloud-ml-platform) |
 | Real-time Gemini 4 Live voice AI | Streaming speech, low-latency turn-taking, and tool-connected workflows | [Applied AI portfolio](https://github.com/jdgafx/JDGAFX_CG_GITHUB_PORTFOLIO_APPS) |
 | Bespoke agentic web · 15 verticals + WebMCP | Vertical-specific agentic experiences with browser-native tool discovery | [Live showcase](https://nh-ai-sites.web.app) · [WebMCP lead operations](https://github.com/jdgafx/webmcp-leadops) |
+| Blocktopia engineering showcase | WebGL2 rendering, Cloud TPU v5e reinforcement learning, and mobile performance architecture | [jdgafx/blocktopia-engineering-showcase](https://github.com/jdgafx/blocktopia-engineering-showcase) |
 | Zero-trust AI Airlock + encrypted browser vault | Isolated agent execution and encrypted, domain-scoped browser sessions | Architecture walkthrough available on request |
 | Low-latency quant + 3D PBR/RL engine | Trading systems, real-time 3D rendering, and reinforcement-learning environments | [Trading API](https://github.com/jdgafx/open-algotrade-api) · [Blocktopia](https://github.com/jdgafx/blocktopia) |
 | Clang 24 Linux kernel performance stack | ThinLTO, AutoFDO, Propeller, and BOLT in a repeatable kernel build pipeline | [ndai-hyper-kernel](https://github.com/jdgafx/ndai-hyper-kernel) |
