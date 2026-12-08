@@ -1,68 +1,55 @@
-# Christopher Gentile
+# Chris Gentile · Applied AI Systems
 
-**Applied AI Engineer** building agentic systems, RAG workflows, browser automation, and production integrations with Python and TypeScript.
+I architect and ship production AI systems across models, agents, data, interfaces, and infrastructure. I bring 17 years of enterprise delivery experience to problems where reliability, security, and measurable impact matter.
 
-I turn ambiguous business workflows into observable software: model orchestration, retrieval, tool use, streaming interfaces, deployment, evaluation, and failure recovery. My background combines hands-on AI engineering with 17 years of enterprise solution delivery.
+## Work with me
 
-[Portfolio](https://jdgafx.github.io) · [LinkedIn](https://www.linkedin.com/in/chrisgentile1/) · [Email](mailto:cnjgentile@gmail.com)
+| Hiring · Staff / Principal Applied AI | Custom high-impact builds |
+| --- | --- |
+| Hiring for technical leadership that sets direction and delivers. [Email Chris](mailto:chris@ndai.dev) · [LinkedIn](https://www.linkedin.com/in/chrisgentile1/) | Bring a consequential workflow or product challenge. [Email Chris](mailto:chris@ndai.dev) · [Project showcase](https://nh-ai-sites.web.app) · [Proof](https://ndai.dev/proof) · [NDAI](https://ndai.dev) |
 
-## Selected work
+## Flagship systems
 
-### [Deployed AI application portfolio](https://github.com/jdgafx/JDGAFX_CG_GITHUB_PORTFOLIO_APPS)
+| System | Engineering focus | Public evidence |
+| --- | --- | --- |
+| Cloud TPU v5e Spot ML platform | Burst-and-delete ML workloads; `gemini-embedding-2` GA, `gemini-decision-1`, and Cloudflare R2 | `jdgafx/ndai-cloud-ml-platform` is not yet public |
+| Real-time Gemini 4 Live voice AI | Streaming speech, low-latency turn-taking, and tool-connected workflows | [Applied AI portfolio](https://github.com/jdgafx/JDGAFX_CG_GITHUB_PORTFOLIO_APPS) |
+| Bespoke agentic web · 15 verticals + WebMCP | Vertical-specific agentic experiences with browser-native tool discovery | [Live showcase](https://nh-ai-sites.web.app) · [WebMCP lead operations](https://github.com/jdgafx/webmcp-leadops) |
+| Zero-trust AI Airlock + encrypted browser vault | Isolated agent execution and encrypted, domain-scoped browser sessions | Architecture walkthrough available on request |
+| Low-latency quant + 3D PBR/RL engine | Trading systems, real-time 3D rendering, and reinforcement-learning environments | [Trading API](https://github.com/jdgafx/open-algotrade-api) · [Blocktopia](https://github.com/jdgafx/blocktopia) |
+| Clang 24 Linux kernel performance stack | ThinLTO, AutoFDO, Propeller, and BOLT in a repeatable kernel build pipeline | [ndai-hyper-kernel](https://github.com/jdgafx/ndai-hyper-kernel) |
 
-Thirteen independently deployed applications on live public data, covering multi-agent research, document intelligence, verified code review, streaming voice, data analysis, model comparison, content workflows, vision, analytics, browser automation, and LangGraph agents with checkpoint rewind, human-approved GitHub issue triage, and map-reduce summarisation. Built with React, TypeScript, serverless APIs, streaming interfaces, and anthropic/claude-haiku-5.5 through OpenRouter.
+## System architecture
 
-**Owned:** application architecture, implementation, deployment, provider integration, and operational hardening.
+```mermaid
+flowchart LR
+    U[People and workflows] --> I[Web, voice, and browser interfaces]
+    I --> G[Identity, policy, and AI Airlock]
+    G --> O[Agent and workflow orchestration]
+    O --> M[Models, retrieval, and decision systems]
+    O --> T[Approved tools and service APIs]
+    M --> D[Encrypted data and object storage]
+    T --> D
+    O --> E[Evaluation, telemetry, and audit]
+    E --> O
+```
 
-**Evidence:** [source and architecture](https://github.com/jdgafx/JDGAFX_CG_GITHUB_PORTFOLIO_APPS) · [live portfolio](https://jdgafx.github.io/JDGAFX_CG_GITHUB_PORTFOLIO_APPS/)
+## Engineering standards
 
-### [Open AlgoTrade API](https://github.com/jdgafx/open-algotrade-api)
+- **Zero mocks:** production paths use real integrations and data.
+- **Fail closed:** dependency, validation, and policy failures stop the workflow with a clear error.
+- **$0-idle cloud:** eligible compute scales to zero; burst workloads shut down when complete.
+- **Evidence over claims:** public work links to source or live deployments. Customer systems remain private.
 
-FastAPI service integrating a trading application with the Hyperliquid DEX. Includes account and portfolio flows, strategy controls, positions, trade history, health checks, and container deployment.
+## Selected public work
 
-**Owned:** backend API design, exchange integration, persistence, deployment configuration, and operational endpoints.
+- [Applied AI portfolio](https://github.com/jdgafx/JDGAFX_CG_GITHUB_PORTFOLIO_APPS) — agent, retrieval, voice, vision, code review, and evaluation applications.
+- [Company operations agent](https://github.com/jdgafx/company-ops-agent) — tool-using FastAPI and MCP agent with CI evaluation.
+- [WebMCP lead operations](https://github.com/jdgafx/webmcp-leadops) — browser agents using typed tools against a live interface.
+- [VX Scribe](https://github.com/jdgafx/vxscribe) — local-first meeting capture and live transcription.
+- [Blocktopia](https://github.com/jdgafx/blocktopia) — multiplayer 3D world and reinforcement-learning environment.
+- [Linux kernel performance stack](https://github.com/jdgafx/ndai-hyper-kernel) — Clang 24, ThinLTO, AutoFDO, Propeller, and BOLT.
 
-**Evidence:** [source and API documentation](https://github.com/jdgafx/open-algotrade-api)
+## Contact
 
-## Agent skills
-
-Seven skills I use daily, in [`skills/`](skills). Each is a folder with a `SKILL.md` plus the scripts and notes it relies on, and each works in Claude Code, Codex and the ChatGPT desktop app. [Install instructions for both](skills/README.md#install), or run `skills/install.sh`.
-
-- **[ship](skills/ship)**: a closed-loop acceptance gate. It builds the app, has a fresh verifier use it for real, fixes from the repro and re-verifies, until it passes or provably stops converging.
-- **[cloud-browser-login](skills/cloud-browser-login)**: logs into my own accounts on any website from a cloud session, in a real Chromium browser. It picks the safest login route, asks once for exactly the secrets it needs, and records per-site lessons.
-- **[retell-voice-agent](skills/retell-voice-agent)**: design, build, audit and verify Retell AI voice and SMS agents, with a three-layer verification method and a catalogue of pitfalls found on real calls.
-- **[deepgram-voice-agent](skills/deepgram-voice-agent)**: build and gauntlet-test Deepgram Voice Agent API agents against persona scenarios, checking the real side effects (bookings, emails) rather than the chat.
-- **[dialora](skills/dialora)**: build, configure and verify Dialora.ai voice agents end to end, from prompts and knowledge bases to tools, phone numbers and agency sub-accounts.
-- **[autonomous-systems-audit](skills/autonomous-systems-audit)**: a read-only health audit of my self-driving agent harness, its test suite, knowledge graph and memory stores, backed by a telemetry probe and file and line citations.
-- **[pme-cdp](skills/pme-cdp)**: drives an already-logged-in Chrome over CDP instead of a fresh browser that gets bot-blocked and logged out.
-
-## Private production case studies
-
-### AI website generation and quality-control pipeline
-
-Built a resumable generation system that transforms structured lead data into fact-safe site contracts, rendered websites, deterministic checks, real-browser visual review, bounded repair, deployment, and auditable receipts. Individual failures remain isolated so a batch can continue safely.
-
-### Human-reviewed operations assistant
-
-Built an agentic filing workflow across email, spreadsheets, and cloud storage. It reconciles prior submissions, collects and deduplicates receipts, prepares the next filing package, and creates a reviewable draft while keeping final sending under human control.
-
-### Self-hosted meeting intelligence
-
-Designed an ephemeral meeting-bot control plane for Meet, Teams, and Zoom with per-participant transcription, structured summaries, protected storage, and post-processing audio deletion. The architecture targets a substantial per-hour cost reduction versus managed transcription platforms.
-
-These production systems remain private because they include customer workflows, account integrations, deployment topology, and sensitive operational data. Sanitized architecture walkthroughs and redacted acceptance evidence are available where appropriate.
-
-## Additional client delivery
-
-- Built voice-agent workflows with knowledge-base grounding, calendar booking, transcript analysis, CRM updates, and lead alerts.
-- Automated a 256-image audit and 153-asset Webflow replacement workflow, reducing transferred media from 274 MB to 36 MB.
-- Delivered a 102-page production website rebuild with structured data, programmatic metadata, and reusable content architecture.
-
-Client source remains private. Architecture and implementation details are available in a technical walkthrough where appropriate.
-
-## Engineering focus
-
-- **Agentic systems:** orchestration, tool use, evaluation, lifecycle control, and failure handling
-- **Applied AI:** RAG, multimodal and voice workflows, model/provider integration, and structured outputs
-- **Delivery:** Python, TypeScript, APIs, streaming, browser automation, CI/CD, and deployment
-- **Enterprise solutions:** technical discovery, architecture communication, adoption, and executive alignment
+[chris@ndai.dev](mailto:chris@ndai.dev) · [LinkedIn](https://www.linkedin.com/in/chrisgentile1/) · [NDAI](https://ndai.dev)
